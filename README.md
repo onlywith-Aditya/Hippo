@@ -1,9 +1,19 @@
 # 💊 MediTrack - Medication Tracker
+## 📱 Screenshots
 
-[![Flutter](https://img.shields.io/badge/Flutter-3.16.0-blue.svg)](https://flutter.dev)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-lightgrey)](https://flutter.dev)
+## 📱 Screenshots
 
+1. **Dashboard**
+   ![Dashboard](lib/assets/images/1.png)
+
+2. **Add Medicine**
+   ![Add Medicine](lib/assets/images/2.png)
+
+3. **Schedule**
+   ![Schedule](lib/assets/images/3.png)
+
+4. **Profile**
+   ![Profile](lib/assets/images/4.png)
 > A modern medication management and adherence tracking app built with Flutter.
 
 ---
